@@ -1,0 +1,11 @@
+{
+  "path": "solomon-islands/national/caselaw",
+  "name": "Solomon Islands case law",
+  "language": "en",
+  "kind": "judgments",
+  "history": "in-force",
+  "in_force_trailer": "Decided",
+  "corpus": "sb/national/caselaw",
+  "coverage": "1 decisions of the courts of the Solomon Islands, one file and one commit each, dated the day of decision",
+  "record_note": "Court decisions, not laws. Published by Lexifina for free, non-commercial public access, with the source named. The terms the decisions are reused under are in LICENSE."
+}
